@@ -1,0 +1,132 @@
+.hero {
+    background-color: lightblue;
+    padding: 8rem 2rem 4rem;
+}
+
+.hero-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    color: white; 
+    text-align: center;
+    animation: fadeIn 1s ease forwards;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: white;
+    margin: 1rem 0;
+    text-align: center;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.hero-buttons .btn {
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+    display: inline-block;
+    margin: 0.5rem;
+}
+
+.btn-primary {
+    background-color: white; 
+    color: black;
+}
+
+.btn-primary:hover {
+    background-color: black;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: lightblue; 
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: white;
+    color: black;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+.services {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.services h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.services .subtitle {
+    font-size: 1.1rem;
+    color: gray;
+    margin-bottom: 3rem;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 50%;
+    color: white;
+}
+
+.card-blue i { background-color: blue; }
+.card-green i { background-color: green; }
+.card-yellow i { background-color: yellow; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+a{text-decoration: none;}
+
+@media (max-width: 1024px) {
+    .hero-flex { flex-direction: column; }
+    .cards { flex-direction: column; }
+}
+
+@media (max-width: 700px) {
+    .hero h1 { font-size: 2rem; }
+    .hero p { font-size: 1rem; }
+}

@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logincard {
+    width: 30%;
+    background-color: #ffffff;
+    margin: 15rem auto;
+    box-shadow: 0px 2px 8px 2px black;
+    border-radius: 10px;
+    padding: 3rem;
+    text-align: center;
+}
+
+.userwrapper {
+    color: #2f4155;
+    font-size: 2rem;
+    padding-bottom: 0.5rem;
+}
+
+h1 {
+    color: #2f4155;
+    margin-bottom: 10px;
+}
+
+.logincard a {
+    text-decoration: none;
+}
+
+.logincard p {
+    color: #2f4155;
+    font-size: small;
+    padding: 0.3rem;
+}
+
+.wrapper1, .wrapper {
+    padding-left: 1rem;
+    padding-top: 1rem;
+    text-align: left;
+}
+
+.mail, .pass {
+    color: black;
+    padding: 0px;
+}
+
+.span1, .span2 {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-right: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.span2 {
+    padding-top: 1px;
+}
+
+input {
+    padding-top: 4.5px;
+    padding-left: 10px;
+    border: 2px solid #f6faf9;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    width: calc(100% - 40px);
+}
+
+i {
+    padding-left: 5px;
+}
+
+.fa-eye {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.signinbtn button {
+    border-color: #2f4155;
+    background-color: #2f4155;
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 1rem auto;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.signinbtn button:hover {
+    background-color: #111b27;
+    color: white;
+}
+
+.fyp {
+    margin: 1rem;
+}
+
+.fyp a {
+    color: #2f4155;
+    text-decoration: none;
+}
+
+.fyp .fyp2:hover {
+    width: fit-content;
+    margin: 0 auto;
+    border-radius: 15px;
+    transform: translateY(-5px);
+}
+
+.fyp .fyp2 {
+    transition: all 100ms ease-in-out;
+}
+
+.fyp .fyp2 a:hover {
+    color: #2f4155;
+}
+
+.black {
+    color: black;
+}
+
+.red {
+    color: red;
+    transition: all 100ms ease-in-out;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.red:hover {
+    background-color: red;
+    color: white;
+    margin: 0rem 2rem;
+    border-radius: 10px;
+    transform: translate(-5px);
+}
+
+.navy {
+    color: #2f4155;
+    transition: all 100ms ease-in-out;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.navy:hover {
+    background-color: #2f4155;
+    color: white;
+    margin: 0rem 2rem;
+    border-radius: 10px;
+    transform: translate(-5px);
+}
+
+.black2 {
+    padding: 1.5rem;
+    color: black;
+}
+
+.black2 a {
+    color: #2f4155;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.black2 a:hover {
+    color: #565a5f;
+}
+
+hr {
+    margin: 20px 0;
+}
+a{text-decoration: none;
+color: white;}
+
+.form-message {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+}
+
+.form-message.success {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.form-message.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 768px) {    
+    .logincard {
+        width: 90%;
+        margin: 10rem auto;
+        padding: 2rem;
+    }
+    
+    .userwrapper {
+        font-size: 1.5rem;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .wrapper1, .wrapper {
+        padding-left: 0;
+    }
+    
+    input {
+        width: calc(100% - 35px);
+        font-size: 14px;
+    }
+    
+    .signinbtn  button{
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .red, .navy {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .black2 {
+        padding: 1rem;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logincard {
+        width: 95%;
+        margin: 10rem auto;
+    }
+    
+    .userwrapper {
+        font-size: 1.2rem;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+    
+    input {
+        padding-top: 8px;
+        padding-left: 8px;
+        font-size: 14px;
+    }
+    
+    .signinbtn  button{
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .red, .navy {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .black2 {
+        padding: 0.5rem;
+        font-size: 14px;
+    }
+}

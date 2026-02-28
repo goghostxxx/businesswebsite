@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="./css/navbarfooterstyles.css">
+    <link rel="stylesheet" href="./css/signupstyles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="container">
+        <h1><i class="fa-solid fa-rocket"></i> Your Business</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label class="hamburger" for="menu-toggle">&#9776;</label>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a class="btn-signup" href="signup.html">Sign Up</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <div class="signup-card">
+<section class="first-section">
+        <span>
+        <i class="fa-solid fa-user-plus"></i>
+    </span>
+    <h1>
+        Create Account
+    </h1>
+    <p>
+        join us and start your journey
+    </p>
+</section>   
+
+    <form>
+        <div class="name-holder">
+            <label> 
+                <p>First Name</p>
+                <input class="input1"
+                type="text">
+            </label>
+            <label> 
+                <p>Last Name</p>
+                <input class="input1"
+                type="text">
+            </label>
+        </div>
+        <label> 
+                <p>
+                    Email Address
+                </p>
+                <span class="span1">
+                    <i class="fa-solid fa-envelope"></i>
+                </span>
+                <input type="email" name="" id="boxsize">
+        </label>
+        <label> 
+                <p>
+                    Phone Number
+                </p>
+                <span class="span1">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+                <input 
+                type="tel" id="boxsize">
+        </label>
+        <label> 
+                <p>
+                    Company (Optional)
+                </p>
+                <span class="span1">
+                    <i class="fa-solid fa-building"></i>
+                </span>
+                <input type="text" id="boxsize">
+        </label>
+        <label> 
+                <p>
+                    Password
+                </p>
+                <span class="span1">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+                <input type="password" name="" id="passbox">
+                <span class="span2">
+                    <i class="fa-solid fa-eye-slash"></i>
+                </span>
+                <p>
+                Password must be at least 8 characters long and contain uppercase, lowercase, and numbers.
+                </p>
+        </label>
+        <label> 
+                <p>
+                    Confirm Password
+                </p>
+                <span class="span1">
+                    <i class="fa-solid fa-lock"></i>
+                </span>
+                <input type="password" name="" id="boxsize">
+        </label> <br> <br>
+        <label > 
+                <input type="checkbox" name="" id="" required (You must agree to the terms and conditions.)>
+                I agree to the <a href="">Terms of Service</a>  and <a href="">Privacy Policy</a>
+        </label> <br> <br>
+        <label > 
+                <input type="checkbox" name="" id=""> Subscribe to our newsletter for updates and offers
+        </label>
+
+        <div class="form-message"></div>
+
+        <div class="create-account">
+            <button type="submit">
+                <i class="fa-solid fa-user-plus"></i>
+                Create Account
+            </button>
+        </div>
+    </form>
+
+    <section class="second-section">
+        <p>
+            Or sign up with: 
+        </p>
+        <a href="">
+            <p class="red">
+            <i class="fa-brands fa-google"></i>
+            Continue with Google
+            </p>
+        </a>
+        <a href="">
+            <p class="navy">
+            <i class="fa-brands fa-facebook-f"></i>
+            Continue with Facebook
+            </p>
+        </a>
+        <p class="black">
+            Already have an account? 
+            <a href="login.html">Sign in here</a>
+        </p>
+    </section>
+    </div>
+    
+<footer>
+    <div class="container footer-flex">
+        <div class="footer-section">
+            <h4>Your Business</h4>
+            <p>Providing innovative solutions for modern businesses since 2020</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-map-marker-alt"></i> 123 Business St, City, State 12345</p>
+            <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> info@yourbusiness.com</p>
+        </div>
+        <div class="footer-section">
+            <h4>Newsletter</h4>
+            <p>Subscribe to get updates on our latest offers</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Your Business. All Rights Reserved.</p>
+        <div>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+<script src="./forms.js"></script>
+</body>
+</html>
